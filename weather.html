@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Professional Grid</title>
+    <script src="https://fontawesome.com" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="wheather.css">
+</head>
+<body>
+    <div class="maincontainer">
+        <div class="header">
+            <div class="logocontainer">
+                <div class="logoicon"><i class="fa-solid fa-sun"></i></div>
+                <div class="logotext">Weather Now</div>
+            </div>
+            <div class="unitcontainer">
+                <div class="gareicon"><i class="fa-solid fa-gear"></i></div>
+                <div class="unittext">Units</div>
+                <div class="option">
+                    <select name="item" id="item">
+                        <option value="c">Celsius (°C)</option>
+                        <option value="f">Fahrenheit (°F)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="searchsection">
+            <div class="headinginfo">
+                <h1>How's the sky looking today?</h1>
+            </div>
+            <div class="inputbox">
+                <input type="search" id="weather" placeholder="Search for a place...">
+                <button id="searchBtn">Search</button>
+            </div>
+        </div>
+        
+    
+        <div class="maincontentContainer">
+            
+            
+            <div class="leftside">
+                
+                
+                <div class="mainCard">
+                    <div class="backtext">
+                        <div class="lefttext">
+                            <h3 id="cityName">Berlin, Germany</h3>
+                            <p>Tuesday, August 5, 2025</p>
+                        </div>
+                    </div>
+                    <div class="righttext">
+                        <h3><span id="mainTemp">20</span>°</h3>
+                    </div>
+                </div>
+
+                
+                <div class="card4">
+                    <div class="card1">
+                        <span>Feels Like</span>
+                        <p>18°</p>
+                    </div>
+                    <div class="card1">
+                        <span>Humidity</span>
+                        <p>46%</p>
+                    </div>
+                    <div class="card1">
+                        <span>Wind</span>
+                        <p>14 km/h</p>
+                    </div>
+                    <div class="card1">
+                        <span>Precipitation</span>
+                        <p>0 mm</p>
+                    </div>
+                </div>
+
+                <div class="card7">
+                    <div class="card7-item"><span class="day">Tue</span><i class="fa-solid fa-cloud-rain"></i><span class="temp">20°</span></div>
+                    <div class="card7-item"><span class="day">Wed</span><i class="fa-solid fa-cloud-showers-heavy"></i><span class="temp">21°</span></div>
+                    <div class="card7-item"><span class="day">Thu</span><i class="fa-solid fa-sun"></i><span class="temp">24°</span></div>
+                    <div class="card7-item"><span class="day">Fri</span><i class="fa-solid fa-cloud-sun"></i><span class="temp">25°</span></div>
+                    <div class="card7-item"><span class="day">Sat</span><i class="fa-solid fa-cloud-sun-rain"></i><span class="temp">21°</span></div>
+                    <div class="card7-item"><span class="day">Sun</span><i class="fa-solid fa-cloud"></i><span class="temp">25°</span></div>
+                    <div class="card7-item"><span class="day">Mon</span><i class="fa-solid fa-smog"></i><span class="temp">24°</span></div>
+                </div>
+            </div>
+
+            <div class="rightside">
+                <h3>Hourly Forecast</h3>
+                <div class="hourly-item"><span>3 PM</span><strong>20°</strong></div>
+                <div class="hourly-item"><span>4 PM</span><strong>20°</strong></div>
+                <div class="hourly-item"><span>5 PM</span><strong>20°</strong></div>
+                <div class="hourly-item"><span>6 PM</span><strong>19°</strong></div>
+                <div class="hourly-item"><span>7 PM</span><strong>18°</strong></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    
+    <!-- <script src="weather.js"></script> -->
+     <script src="weather.js"></script>
+</body>
+</html>

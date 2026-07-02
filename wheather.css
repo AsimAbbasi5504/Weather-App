@@ -1,0 +1,215 @@
+/* --- Base / Reset Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: #0b0f19;
+    color: white;
+    padding: 20px 40px;
+}
+
+.maincontainer {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    row-gap: 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.logocontainer, .unitcontainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logoicon {
+    color: #ff9f43;
+    font-size: 1.5rem;
+}
+.logotext {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.option select {
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+    padding: 6px 12px;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+}
+
+.searchsection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.headinginfo h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+.inputbox {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+.inputbox input {
+    flex: 1;
+    padding: 12px 20px;
+    background-color: #1a2035;
+    border: 1px solid #2e3856;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+.inputbox button {
+    background-color: #4b6bfb;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.inputbox button:hover {
+    background-color: #3b5bdb;
+}
+
+.maincontentContainer {
+    display: grid;
+    grid-template-columns: 2.8fr 1.2fr;
+    gap: 25px;
+}
+
+.leftside {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 25px;
+}
+
+.mainCard {
+    background: linear-gradient(135deg, #253368, #161f43);
+    border-radius: 16px;
+    padding: 30px;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+.lefttext h3 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+.lefttext p {
+    color: #94a3b8;
+}
+.righttext h3 {
+    font-size: 4.5rem;
+    font-weight: 300;
+}
+
+.card4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.card1 {
+    background-color: #111827;
+    border: 1px solid #1f293d;
+    border-radius: 12px;
+    padding: 20px;
+    height: 110px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+.card1 span {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+.card1 p {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.card7 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+.card7-item {
+    background-color: #111827;
+    border: 1px solid #1f293d;
+    border-radius: 12px;
+    padding: 15px 5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.card7-item .day {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+.card7-item .temp {
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.rightside {
+    background-color: #111827;
+    border: 1px solid #1f293d;
+    border-radius: 16px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.rightside h3 {
+    font-size: 1.1rem;
+    border-bottom: 1px solid #1f293d;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+}
+.hourly-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #1f293b;
+}
+.hourly-item:last-child {
+    border: none;
+}
+
+@media (max-width: 900px) {
+    .maincontentContainer {
+        grid-template-columns: 1fr;
+    }
+    .card4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .card7 {
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+}
